@@ -1,0 +1,5 @@
+.zed
+.env
+eslint.config.js
+node_modules/
+config.json
